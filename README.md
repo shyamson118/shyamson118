@@ -1,102 +1,59 @@
+# Shyam Son Karanam
 
-<div align="center">
+**AI/ML Engineer and Data Analyst**
 
-# Shyam Son
+I build GenAI applications with RAG pipelines, AI agents and FastAPI services, and turn raw data into business insights through analysis and dashboards.
 
-### AI Engineer | Python Developer | Generative AI Enthusiast
-
-Building intelligent applications and exploring the possibilities of Artificial Intelligence.
-
-[GitHub](https://github.com/shyamson118) · [LinkedIn](https://linkedin.com/in/shyam-son)
-
-</div>
+[LinkedIn](https://linkedin.com/in/shyam-son) | [Email](mailto:shyamson2004@gmail.com)
 
 ---
 
-## About Me
+## Tech Stack
 
-I am a B.Tech graduate passionate about software development, artificial intelligence, and building practical technology solutions.
-
-My interests lie in developing intelligent applications using Machine Learning, Generative AI, Large Language Models, and modern backend technologies.
-
-- Interested in AI Engineering and Software Development.
-- Building applications using Python and modern AI frameworks.
-- Exploring RAG pipelines, LLMs, and autonomous AI agents.
-- Continuously learning and improving my engineering skills.
-- Open to opportunities in Software Development and AI Engineering.
-
----
-
-## Technical Expertise
-
-| Domain | Technologies |
+| Area | Tools and Skills |
 |---|---|
-| Programming | Python, SQL, C |
-| AI / ML | Machine Learning, Deep Learning, NLP, Scikit-learn, TensorFlow |
-| Generative AI | LLMs, RAG, LangChain, CrewAI, Prompt Engineering |
-| Backend | FastAPI, Flask, REST APIs |
-| Databases | PostgreSQL, Redis, MySQL |
-| Data Processing | NumPy, Pandas, PySpark |
-| Tools | Git, GitHub, VS Code, Jupyter Notebook |
-| Deployment / UI | Streamlit |
+| Languages | Python, SQL, HTML/CSS |
+| Generative AI | LangChain, CrewAI, Gemini API, OpenAI API, Hugging Face Transformers, FAISS, RAG, Prompt Engineering |
+| Machine Learning | scikit-learn, XGBoost, TensorFlow, Keras, OpenCV, Feature Engineering, Time Series Forecasting, Clustering |
+| Data and Visualization | Pandas, NumPy, PySpark, Matplotlib, Seaborn, Power BI, Tableau, Excel |
+| Backend and Databases | FastAPI, REST APIs, Microservices, MySQL, PostgreSQL |
+| DevOps and Cloud | Docker, Git, GitHub Actions, CI/CD, MLflow, Google Cloud (Vertex AI basics) |
 
 ---
 
-## Selected Projects
+## AI and Machine Learning Projects
 
-### 01. FinSight Bot
-An AI-powered financial document assistant that enables users to interact with financial information through natural language.
-
-**Stack:** Python · LangChain · FAISS · Gemini · Streamlit
-
-[Repository →](https://github.com/shyamson118/FINSIGHT-BOT)
-
-### 02. Multi-Agent Research Assistant
-An AI research application designed to coordinate multiple specialized agents for automated research and information gathering.
-
-**Stack:** Python · CrewAI · FastAPI · Gemini · Groq
-
-### 03. Phishing Website Detection
-A machine learning application that identifies potentially malicious websites using website-related features and classification techniques.
-
-**Stack:** Python · XGBoost · Scikit-learn · Flask
+| Project | Highlights | Stack |
+|---|---|---|
+| [Multi-Agent Research Assistant](https://github.com/shyamson118/Multi-Agent-Research-Assistant) | Agents for web search, summarization and Q&A, with guardrails checked across 50+ test queries | CrewAI, LangChain, Gemini API, FastAPI, Docker |
+| [FinSight Bot](https://github.com/shyamson118/FINSIGHT-BOT) | RAG-based financial news analyzer; 35% better response relevance than naive prompting | LangChain, FAISS, Gemini API, Streamlit |
+| [PHISH WEB](https://github.com/shyamson118/Phishing-website-detection) | Real-time phishing URL detection API with 86% accuracy on 18 engineered features | XGBoost, FastAPI, Docker, Streamlit |
 
 ---
 
-## Current Focus
+## Data Analytics Projects
 
-- Advanced Python and software engineering.
-- Agentic AI and multi-agent architectures.
-- Retrieval-Augmented Generation (RAG).
-- Large Language Models and AI application development.
-- FastAPI, REST APIs, and backend architecture.
-- Database design and system development.
-- Model deployment and MLOps.
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shyamson118&show_icons=true&hide_border=true&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shyamson118&layout=compact&hide_border=true&theme=transparent)
-
-</div>
+| Project | Highlights | Stack |
+|---|---|---|
+| [Vrinda Store Sales Analysis](https://github.com/shyamson118/Vrinda-Store-Sales-Analysis-2022) | 31,000+ sales records analyzed; female customers drove 64% of revenue | Excel, Pivot Tables, Power BI |
+| [Supply Chain Analytics](https://github.com/shyamson118/Supply-Chain-Analytics-Dashboard) | Delivery delay and profit metrics prepared for Power BI reporting | Python, Pandas, NumPy |
+| [IPL Dashboard Analysis](https://github.com/shyamson118/IPL-Dashboard-Analysis) | Team, venue and toss insights from 1,169 matches | Excel, Pivot Charts, Slicers |
+| [Walmart Store Sales Analysis](https://github.com/shyamson118/walmart-store-sales-forecasting) | Seasonal and holiday sales trends with an interactive dashboard | Python, Seaborn, Power BI |
 
 ---
 
-## Connect
+## Education
 
-**GitHub:** [@shyamson118](https://github.com/shyamson118)
+**B.Tech in Mechanical Engineering**, MVGR College of Engineering, Vizianagaram (2022–2026)
 
-**LinkedIn:** [Shyam Son](https://linkedin.com/in/shyam-son)
+## Certifications
+
+- Microsoft Power BI Data Analyst Associate (PL-300), 2026
+- SQL (Advanced), HackerRank, 2026
+- Data Analysis with Pandas and Python, Udemy, 2025
+- Generative AI Learning Path, Google Cloud
+- Machine Learning A-Z: Hands-On Python in Data Science, Udemy
 
 ---
 
-<div align="center">
-
-*Building. Learning. Engineering.*
-
-</div>
+Open to opportunities in AI/ML, Generative AI and Data Analytics.
